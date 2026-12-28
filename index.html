@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--ink:#1d1b1b;--soft:#6b6562;--line:#ece8e5;--red:#8f1d22;--ind:#1f365f;--saf:#c58f2c}
+:root{color-scheme:light;--ink:#1d1b1b;--soft:#6b6562;--line:#ece8e5;--red:#8f1d22;--ind:#1f365f;--saf:#c58f2c;--em:#155a4d;--nar:#c5321d}
 html[lang=az] .en,html[lang=en] .az{display:none!important}
 *{box-sizing:border-box;min-width:0}
 html,body{background:#fff}
@@ -44,18 +44,19 @@ nav a{text-decoration:none;color:var(--soft);padding-block:10px;font-size:15px}
 nav a:hover{color:var(--red)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
 .lang button{all:unset;cursor:pointer;min-width:40px;height:34px;display:grid;place-items:center;border-radius:999px;font-size:13px;font-weight:600;color:var(--soft)}
-.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.lang button[aria-pressed=true]{background:var(--em);color:#fff}
 .lang button:focus-visible{outline:2px solid var(--saf)}
 
 .hero{padding-top:clamp(8px,2.4vw,32px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center}
 .hero h1{font-size:clamp(44px,6.2vw,86px);font-weight:400;line-height:1.02;letter-spacing:.07em;text-transform:uppercase}
-.role{display:flex;align-items:center;gap:16px;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:clamp(22px,2.3vw,28px);letter-spacing:.04em;color:var(--red);margin:.7em 0 1em}
-.role::before{content:"";width:56px;height:1px;background:var(--red);flex:none}
+.role{font-size:12.5px;font-weight:500;line-height:1.9;letter-spacing:.17em;text-transform:uppercase;color:var(--nar);margin:2.2em 0 3em;max-width:none}
+.role i{font-style:normal}
+.role br{display:none}
 .lead{font-size:17px;color:#3d3836}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font-weight:500;font-size:15px;transition:background .2s,color .2s}
-.btn.dark{background:var(--ink);color:#fff}
+.btn.dark{background:var(--em);border-color:var(--em);color:#fff}
 .btn.dark:hover{background:var(--red);border-color:var(--red)}
 .btn:not(.dark):hover{border-color:var(--red);color:var(--red)}
 .creds{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
@@ -257,7 +258,7 @@ footer.band{padding-block:28px 40px;text-align:center;color:var(--soft);font-siz
 .cfoot p{margin:0;font-size:14px;color:var(--soft)}
 #cstat{min-height:1.4em;color:var(--red);font-size:14px}
 #lbadd{min-height:42px;padding:0 18px;font-size:14px;white-space:nowrap}
-#lbadd.on{background:var(--ink);color:#fff}
+#lbadd.on{background:var(--em);border-color:var(--em);color:#fff}
 
 header.band{padding-block:20px 0}
 header .top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px}
@@ -272,7 +273,7 @@ header .top>.icons{justify-self:end}
 [data-sound][aria-pressed=true] .s-off,[data-sound][aria-pressed=false] .s-on{display:none}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hero h1.name{font-size:clamp(50px,6.4vw,92px);line-height:1;letter-spacing:.06em;text-transform:uppercase;font-weight:500;margin-left:-.03em}
+.hero h1.name{font-size:clamp(44px,5.4vw,78px);line-height:1.08;letter-spacing:.1em;text-transform:uppercase;font-weight:400;margin-left:-.02em;color:var(--em)}
 
 @media(max-width:900px){
  header nav{display:none}
@@ -291,6 +292,9 @@ header .top>.icons{justify-self:end}
  header .top>.lang button[aria-pressed=true]{display:none}
 }
 @media(max-width:520px){
+ .role{font-size:11.5px;letter-spacing:.12em}
+ .role br{display:inline}
+ .role i{display:none}
  .logo img{height:38px}
  #bA{display:none}
 }
@@ -347,10 +351,10 @@ header .top>.icons{justify-self:end}
   <div class="wrap">
    <div>
     <h1 class="name"><span class="az" lang="az">Aytən<br>Əliyeva</span><span class="en" lang="en">Aytan<br>Aliyeva</span></h1>
-    <p class="role"><span class="az">Rəssam</span><span class="en">Artist</span></p>
+    <p class="role"><span class="az">Rəssam<i> · </i><br>Veb · Qrafik · İnteryer dizayner</span><span class="en">Artist<i> · </i><br>Web · Graphic · Interior Designer</span></p>
     <p class="lead"><span class="az">Aytən Əliyeva Bakıda doğulub, ABŞ-da yaşayan rəssamdır. O, kətan, çini və divar üzərində işləyir, qədim xalça naxışlarını bu günə gətirir.</span><span class="en">Aytan Aliyeva is a Baku-born artist living in the United States. She paints canvases, porcelain and murals, and brings the patterns of old carpets into the present.</span></p>
     <div class="cta"><a class="btn dark" href="#ceramics"><span class="az">Əsərlərə baxın</span><span class="en">View the work</span></a><a class="btn" href="#contact"><span class="az">Sifariş və əlaqə</span><span class="en">Commissions & contact</span></a></div>
-    <div class="creds"><span><span class="az">Rəssam</span><span class="en">Artist</span></span><span><span class="az">Qrafik dizayner</span><span class="en">Graphic designer</span></span><span><span class="az">İnteryer dizayner</span><span class="en">Interior designer</span></span><span><span class="az">Fotoqraf</span><span class="en">Photographer</span></span><span><span class="az">SOCAR-da 5 il mühəndis</span><span class="en">5 years as an engineer at SOCAR</span></span></div>
+    <div class="creds"><span><span class="az">Fotoqraf</span><span class="en">Photographer</span></span><span><span class="az">SOCAR-da 5 il mühəndis</span><span class="en">5 years as an engineer at SOCAR</span></span></div>
    </div>
    <div class="medal">
     <svg id="med" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
